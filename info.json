@@ -1,0 +1,22 @@
+{
+    "prefix": "flagpack",
+    "name": "Flagpack",
+    "total": 254,
+    "version": "2.1.0",
+    "author": {
+        "name": "Yummygum",
+        "url": "https://github.com/Yummygum/flagpack-core"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT",
+        "url": "https://github.com/Yummygum/flagpack-core/blob/main/LICENSE"
+    },
+    "samples": [
+        "ci",
+        "th"
+    ],
+    "height": 24,
+    "category": "Flags",
+    "palette": true
+}
